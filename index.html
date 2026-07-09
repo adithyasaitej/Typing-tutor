@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Tutor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="top-panel">
+      <div>
+        <p class="label">Typing Tutor</p>
+        <h1>Practice accuracy, speed, and focus.</h1>
+      </div>
+      <button id="restartBtn">New Text</button>
+    </section>
+
+    <section class="modes">
+      <button class="mode" data-mode="beginner">Beginner Keys</button>
+      <button class="mode active" data-mode="words">Words</button>
+      <button class="mode" data-mode="sentences">Sentences</button>
+      <button class="mode" data-mode="stories">Stories</button>
+      <button class="mode" data-mode="daily">Daily Challenge</button>
+      <button class="mode" data-mode="numbers">Numbers</button>
+      <button class="mode" data-mode="punctuation">Punctuation</button>
+      <button class="mode" data-mode="rush">Word Rush Game</button>
+      <button class="mode" data-mode="letters">Letter Blast Game</button>
+    </section>
+
+    <section class="tools">
+      <label>
+        Difficulty
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+      <button id="soundBtn">Sound On</button>
+      <button id="themeBtn">Dark Mode</button>
+    </section>
+
+    <section class="stats">
+      <div>
+        <span id="time">60</span>
+        <p>Seconds</p>
+      </div>
+      <div>
+        <span id="wpm">0</span>
+        <p>WPM</p>
+      </div>
+      <div>
+        <span id="accuracy">100%</span>
+        <p>Accuracy</p>
+      </div>
+      <div>
+        <span id="mistakes">0</span>
+        <p>Mistakes</p>
+      </div>
+      <div>
+        <span id="score">0</span>
+        <p>Score</p>
+      </div>
+      <div>
+        <span id="best">0</span>
+        <p>Best WPM</p>
+      </div>
+    </section>
+
+    <section class="lesson">
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+      <div id="quote" class="quote"></div>
+      <textarea id="input" placeholder="Start typing here..." autofocus></textarea>
+      <p id="message" class="message">Type the text exactly as shown above.</p>
+      <div id="result" class="result hidden"></div>
+      <div id="review" class="review hidden"></div>
+    </section>
+
+    <section id="keyboard" class="keyboard"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
